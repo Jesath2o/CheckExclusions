@@ -4,7 +4,8 @@
       "^https?://[^/]*\\.systecitpros\\.com(/.*)?$",
       "^https?://[^/]*\\.googleadservices\\.com(/.*)?$",
       "^https?://[^/]*\\.apse\\.org(/.*)?$",
-      "^https?://[^/]*\\.fcci-group\\.com(/.*)?$"
+      "^https?://[^/]*\\.fcci-group\\.com(/.*)?$",
+      "^https?://([^/]*\\.)?officeally\\.com(/.*)?$"
     ]
   }
 }
